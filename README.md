@@ -9,7 +9,7 @@
 ## Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-160%20hrs-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-162%20hrs%2020%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 

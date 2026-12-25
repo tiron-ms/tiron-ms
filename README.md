@@ -9,7 +9,7 @@
 ## Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-173%20hrs%2021%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-176%20hrs%2036%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
@@ -36,11 +36,11 @@ Sunday                   68 commits          ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Dart                     7 hrs 8 mins        ██████████████░░░░░░░░░░░   56.35 % 
-Python                   1 hr 11 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.41 % 
-YAML                     57 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.52 % 
-Other                    52 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.95 % 
-JavaScript               50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.68 % 
+Dart                     8 hrs 4 mins        ███████████████░░░░░░░░░░   58.58 % 
+Python                   1 hr 11 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.63 % 
+YAML                     1 hr 8 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.26 % 
+Other                    52 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.38 % 
+JavaScript               50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.14 % 
 ```
 
 

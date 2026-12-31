@@ -9,26 +9,26 @@
 ## Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-187%20hrs%203%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-192%20hrs%203%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                71 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.54 % 
-🌆 Daytime                419 commits         █████████████████░░░░░░░░   68.13 % 
-🌃 Evening                118 commits         █████░░░░░░░░░░░░░░░░░░░░   19.19 % 
-🌙 Night                  7 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.14 % 
+🌞 Morning                72 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.09 % 
+🌆 Daytime                444 commits         █████████████████░░░░░░░░   68.41 % 
+🌃 Evening                126 commits         █████░░░░░░░░░░░░░░░░░░░░   19.41 % 
+🌙 Night                  7 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
 ```
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   145 commits         ██████░░░░░░░░░░░░░░░░░░░   23.58 % 
-Tuesday                  73 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.87 % 
-Wednesday                80 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.01 % 
-Thursday                 78 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.68 % 
-Friday                   78 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.68 % 
-Saturday                 93 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.12 % 
-Sunday                   68 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.06 % 
+Monday                   154 commits         ██████░░░░░░░░░░░░░░░░░░░   23.73 % 
+Tuesday                  79 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.17 % 
+Wednesday                87 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.41 % 
+Thursday                 80 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.33 % 
+Friday                   80 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.33 % 
+Saturday                 101 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.56 % 
+Sunday                   68 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.48 % 
 ```
 
 
@@ -36,11 +36,11 @@ Sunday                   68 commits          ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Dart                     12 hrs 13 mins      ██████████████░░░░░░░░░░░   57.42 % 
-Other                    2 hrs 36 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.25 % 
-YAML                     1 hr 17 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.07 % 
-Kotlin                   1 hr 2 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.93 % 
-Text                     55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.37 % 
+Dart                     15 hrs 16 mins      █████████████████░░░░░░░░   68.92 % 
+Other                    1 hr 52 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.46 % 
+YAML                     1 hr 20 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.03 % 
+Kotlin                   1 hr 2 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.74 % 
+Text                     55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.20 % 
 ```
 
 
